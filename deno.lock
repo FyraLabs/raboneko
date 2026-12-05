@@ -2,7 +2,7 @@
   "version": "5",
   "specifiers": {
     "jsr:@std/dotenv@~0.225.8": "0.225.8",
-    "npm:@ai-sdk/azure@^4.0.131": "4.0.133_zod@4.6.7",
+    "npm:@ai-sdk/azure@^4.0.135": "4.0.138_zod@4.6.7",
     "npm:@prisma/adapter-pg@^7.10.1": "7.10.1",
     "npm:@prisma/client@^7.10.1": "7.10.1_prisma@7.10.1__@types+node@26.6.5__@types+react@19.3.0__react@19.3.1__react-dom@19.3.1___react@19.3.1_@types+node@26.6.5_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1__react@19.3.1",
     "npm:@sentry/cli@^3.8.2": "3.8.2",
@@ -27,21 +27,21 @@
     }
   },
   "npm": {
-    "@ai-sdk/azure@4.0.133_zod@4.6.7": {
-      "integrity": "sha512-uqxv4kx+N6xCPg1Q6GY2wswhdC30RcGtvs1/i+BSrrgoG0MmNgnw3OGTJo38pWaEISK2dBw/diCfFNxSSxch2g==",
+    "@ai-sdk/azure@4.0.138_zod@4.6.7": {
+      "integrity": "sha512-DDWkP4Ls+FWC/1r4/RmujDj59ZUm9kMOaV0xCpfVdeQjZSbDI/QqfgsvRuzmvKRLbYjevUo8WCyViSzUZsJ9Nw==",
       "dependencies": [
         "@ai-sdk/deepseek",
         "@ai-sdk/openai",
-        "@ai-sdk/provider@4.0.39",
-        "@ai-sdk/provider-utils@5.0.85_zod@4.6.7",
+        "@ai-sdk/provider@4.0.40",
+        "@ai-sdk/provider-utils@5.0.88_zod@4.6.7",
         "zod"
       ]
     },
-    "@ai-sdk/deepseek@3.0.91_zod@4.6.7": {
-      "integrity": "sha512-QLEJbJmkGA/kSP6COPrX4iNxgAe2egdUPj9fZULOgzHefhat/tL1K9zGZdqNOTo+Aj/3qR49aj3IiCOayvjCHA==",
+    "@ai-sdk/deepseek@3.0.94_zod@4.6.7": {
+      "integrity": "sha512-lj/35hPxOK0HtOOmq360xB8SDHlHyduXE4/KHl5wj3hIjq6aud98y6+3FywtJPbqF2fqNncH1cB6DMQgHNoEYQ==",
       "dependencies": [
-        "@ai-sdk/provider@4.0.39",
-        "@ai-sdk/provider-utils@5.0.85_zod@4.6.7",
+        "@ai-sdk/provider@4.0.40",
+        "@ai-sdk/provider-utils@5.0.88_zod@4.6.7",
         "zod"
       ]
     },
@@ -54,11 +54,11 @@
         "zod"
       ]
     },
-    "@ai-sdk/openai@4.0.125_zod@4.6.7": {
-      "integrity": "sha512-YKYn8DVW8YbosdshXfPbcX9J1EORv72TMnw7eLn8i3uX7lHtW+/on5V8cfeGJYci0boDvxv7yD8J7vUovIwaOQ==",
+    "@ai-sdk/openai@4.0.130_zod@4.6.7": {
+      "integrity": "sha512-F4eB6wRZ0df4lJhlvZGXZRWeSRI/2bSyQj7KiklBEzeXD4uYz7Q+HbveYf2nWuwhlmxX8eX5rXfCldvBqNMH9w==",
       "dependencies": [
-        "@ai-sdk/provider@4.0.39",
-        "@ai-sdk/provider-utils@5.0.85_zod@4.6.7",
+        "@ai-sdk/provider@4.0.40",
+        "@ai-sdk/provider-utils@5.0.88_zod@4.6.7",
         "zod"
       ]
     },
@@ -72,10 +72,10 @@
         "zod"
       ]
     },
-    "@ai-sdk/provider-utils@5.0.85_zod@4.6.7": {
-      "integrity": "sha512-kpqFmdbhtslrRKbEvX/FuazM/4ZWGweHRczGsz+NTk3lXfqfjLBRrEdyOn+kZV5Lr6RTkfZqH0C5ny/CTFwq+Q==",
+    "@ai-sdk/provider-utils@5.0.88_zod@4.6.7": {
+      "integrity": "sha512-uo+8dBXdAMFSszHEKz29N3iY8WtK5fQQytcw4DDXPAfxq8vCfmVfq7bOJiAJpRCfBTihQKWVQd2Pc/2UTuctEg==",
       "dependencies": [
-        "@ai-sdk/provider@4.0.39",
+        "@ai-sdk/provider@4.0.40",
         "@standard-schema/spec",
         "@workflow/serde",
         "eventsource-parser",
@@ -88,8 +88,8 @@
         "json-schema"
       ]
     },
-    "@ai-sdk/provider@4.0.39": {
-      "integrity": "sha512-jRvAhvW23+TeMGVCME2WGejP/TjzyDg7TplUep3t8HcEYnC2/8zqhCy9RRrjjVs1ljcygABZ8pQ21MbCRdF01w==",
+    "@ai-sdk/provider@4.0.40": {
+      "integrity": "sha512-NtOF+ZFG6L1LIADoPAWy3yKMJgUOMlnB26eF/Qo9G5rMT6QkorqjJ03jX+i0t0Qm8fpC6ZkL7cInn92r6cmngA==",
       "dependencies": [
         "json-schema"
       ]
@@ -649,6 +649,7 @@
         "@sentry/cli-win32-i686",
         "@sentry/cli-win32-x64"
       ],
+      "deprecated": true,
       "scripts": true,
       "bin": true
     },
@@ -2005,7 +2006,7 @@
   "workspace": {
     "dependencies": [
       "jsr:@std/dotenv@~0.225.8",
-      "npm:@ai-sdk/azure@^4.0.131",
+      "npm:@ai-sdk/azure@^4.0.135",
       "npm:@prisma/adapter-pg@^7.10.1",
       "npm:@prisma/client@^7.10.1",
       "npm:@sentry/cli@^3.8.2",
