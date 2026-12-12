@@ -22,7 +22,7 @@
     "discord-api-types": "npm:discord-api-types@^0.38.62",
     "discord.js": "npm:discord.js@^14.28.1",
     "fastify": "npm:fastify@^5.12.8",
-    "ioredis": "npm:ioredis@^6.0.0",
+    "ioredis": "npm:ioredis@^6.1.1",
     "parse-duration": "npm:parse-duration@^2.1.11",
     "prisma": "npm:prisma@^7.10.1",
     "slash-create": "npm:slash-create@^7.1.0",
