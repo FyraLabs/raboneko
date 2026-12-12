@@ -5,8 +5,8 @@
     "npm:@ai-sdk/azure@^4.0.135": "4.0.138_zod@4.6.7",
     "npm:@prisma/adapter-pg@^7.10.1": "7.10.1",
     "npm:@prisma/client@^7.10.1": "7.10.1_prisma@7.10.1__@types+node@26.6.5__@types+react@19.3.0__react@19.3.1__react-dom@19.3.1___react@19.3.1_@types+node@26.6.5_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1__react@19.3.1",
-    "npm:@sentry/cli@^3.8.2": "3.8.2",
-    "npm:@sentry/deno@^11.23.0": "11.23.0",
+    "npm:@sentry/cli@^4.7.0": "4.8.0",
+    "npm:@sentry/deno@^11.25.0": "11.27.0",
     "npm:ai@^7.0.187": "7.1.1_zod@4.6.7",
     "npm:bullmq@^6.7.10": "6.7.12_ioredis@6.1.1",
     "npm:cat-loggr@^1.2.2": "1.2.2",
@@ -576,78 +576,30 @@
     "@sapphire/snowflake@3.5.5": {
       "integrity": "sha512-xzvBr1Q1c4lCe7i6sRnrofxeO1QTP/LKQ6A6qy0iB4x5yfiSfARMEQEghojzTNALDTcv8En04qYNIco9/K9eZQ=="
     },
-    "@sentry/cli-darwin@3.8.2": {
-      "integrity": "sha512-S9xIhtpPk5uU0J0dMLz5VCtlBn+OHjG7En8HkZNGYsleNACQOwcG5wcfAnGuq+7x643KrEOubtd1VPtGfrBHsQ==",
-      "os": ["darwin"]
-    },
-    "@sentry/cli-linux-arm64@3.8.2": {
-      "integrity": "sha512-sWKkGTSOqRmGW8d2Q6ir1gBEkvfXWNbDxcf/dF0MJt8q9p594k+04GOm5mZ/VAePKGzs9W8fXE1xfmZ/UNCLcQ==",
-      "os": ["linux", "freebsd", "android"],
-      "cpu": ["arm64"]
-    },
-    "@sentry/cli-linux-arm@3.8.2": {
-      "integrity": "sha512-maj9TXsnyWqNKs+UTHc+/gpsvXPVlCbheH+QHaBx8FD9u0B56REVDfxKUSCzeC9eTGDf0eKAFxbxWiMXKG4B5Q==",
-      "os": ["linux", "freebsd", "android"],
-      "cpu": ["arm"]
-    },
-    "@sentry/cli-linux-i686@3.8.2": {
-      "integrity": "sha512-6aOKjTWGl5XEYCOOha4GO3aq5C7ISmYB8QECec8mFLWx0L3QoXdKtaNQoLUYslsSN0jEmFeOgA0U27Tp5OEBww==",
-      "os": ["linux", "freebsd", "android"],
-      "cpu": ["x86", "ia32"]
-    },
-    "@sentry/cli-linux-x64@3.8.2": {
-      "integrity": "sha512-icx2NoqaxuE4H5khIoRCB/MDX76/kKbDZFvJe/UYloGp9aucxi6c7mk8oDxFvskMFqLfbprQ6RzKH7iILmODQg==",
-      "os": ["linux", "freebsd", "android"],
-      "cpu": ["x64"]
-    },
-    "@sentry/cli-win32-arm64@3.8.2": {
-      "integrity": "sha512-lSzj1ywih1madjyMrTHSjJKPhvErozSsSrG7QF6yIt7dMLYX4Qh9X3puVReh1YB5mOPCX8MJPtur67YJmR1S+w==",
-      "os": ["win32"],
-      "cpu": ["arm64"]
-    },
-    "@sentry/cli-win32-i686@3.8.2": {
-      "integrity": "sha512-k4dPGNNliNY46G/4hSeJygHlMoyMoL292IO+YP3MasBqyqPEy9hz6Py3FjUVW/Ckso52eoAVtGgb6DntFBjIWA==",
-      "os": ["win32"],
-      "cpu": ["x86", "ia32"]
-    },
-    "@sentry/cli-win32-x64@3.8.2": {
-      "integrity": "sha512-IBX5W2M3Zckpg3zOXfnNoayWTKhVlZN/b7ifO7dRArkOsNRzVa2lNB5M7L28O0/ZYu/8V+SnzCoHVGN9bxRdwg==",
-      "os": ["win32"],
-      "cpu": ["x64"]
-    },
-    "@sentry/cli@3.8.2": {
-      "integrity": "sha512-JbB/UTBPRQREkI6CaxD8Cs0ppNc3YT8CROgRV7WeaqPn7mZOAgTYqtcxiW/OF7OquOIHUd0u6gu2vL+g5ITdHQ==",
+    "@sentry/cli-sqlite-wasm@0.8.59": {
+      "integrity": "sha512-HIRpw5de8VcIpySK4nhkYCQgyGG6uT4LFaSLjExffzNS9Zpm8HJMQj7wzrgku6Y4J2fWFxGJeEE1TmLWpxWXiw==",
       "dependencies": [
-        "progress",
-        "proxy-from-env",
-        "undici@6.28.0",
-        "which"
-      ],
+        "node-sqlite3-wasm"
+      ]
+    },
+    "@sentry/cli@4.8.0": {
+      "integrity": "sha512-1asM3YziFrAdG/Kc39047U4cELuUFkh9yGu7sY+vGnx3kkliiGchDi6lSVewRBpiJTqImTI7me7uOw5b0tv0Ww==",
       "optionalDependencies": [
-        "@sentry/cli-darwin",
-        "@sentry/cli-linux-arm",
-        "@sentry/cli-linux-arm64",
-        "@sentry/cli-linux-i686",
-        "@sentry/cli-linux-x64",
-        "@sentry/cli-win32-arm64",
-        "@sentry/cli-win32-i686",
-        "@sentry/cli-win32-x64"
+        "@sentry/cli-sqlite-wasm"
       ],
-      "deprecated": true,
-      "scripts": true,
       "bin": true
     },
-    "@sentry/conventions@0.37.0": {
-      "integrity": "sha512-5bJK79u1g3ATUn9pbv7v5DrBSBjc30Ae9NkjSj6YhR6PlZO80gHyppXnl7O6hsujwuRHhb9hVWIUA1dlkD1YFQ=="
+    "@sentry/conventions@0.38.0": {
+      "integrity": "sha512-JMjECG8vRRZUffebxoqx9BVorVd0J0u4t9xJGY3E2VAGce47v/C6JutV+5muoEXHgDrx68OnMFaQA8qNeD/0tw=="
     },
-    "@sentry/core@11.23.0": {
-      "integrity": "sha512-P3n6gGJXkTWvymroIVaQjk5O9yMngLONxHT8kn9B2ehgLytgCi1R0wgy2EVVfVnrCSFI9OPkaxX4ZwZYGMrz0w==",
+    "@sentry/core@11.27.0": {
+      "integrity": "sha512-XOWLFj4ffYQTlLTSggrXW4dUgRv8FGvnGgQ2M9NoVw0frdpiXvuugmp3zWzVh3vq2qzE06kPlvFTr9lU2i/K2Q==",
       "dependencies": [
         "@sentry/conventions"
       ]
     },
-    "@sentry/deno@11.23.0": {
-      "integrity": "sha512-AzaWU8qYcTBZOFezMct4z5lcWKkUcZCJ47r6pYgFzSCUX5vslMboykHD+qGihrxsoP9wJscMIT0J1yTIVBsV1g==",
+    "@sentry/deno@11.27.0": {
+      "integrity": "sha512-woXCPpZ9rHzVqLLAKjTm6Su51mH2LhhsVLbW7w9QhvuA/lPeg6nU+iqiTJs9wCwC+JtqkuJYHNO8IrGFpnkfAA==",
       "dependencies": [
         "@opentelemetry/api",
         "@sentry/conventions",
@@ -656,15 +608,15 @@
         "@sentry/server-utils"
       ]
     },
-    "@sentry/server-runtime-injection@11.23.0": {
-      "integrity": "sha512-O5W0Iz98wXcUfCtT12rKXFVBU2nHEq32zpKLrZOAPPg3L9kU47KEkEdNndHKzcxM+gkBDH6foe0IRcrKpzbw5A==",
+    "@sentry/server-runtime-injection@11.27.0": {
+      "integrity": "sha512-iPLJTsidZ6J95VSHtCWgPRZIf7Yt8czZ/SZlLH3SZBfMfAB+MkT/zCzq3NAPVYa1+1G3ROEslovoVmS45xrVwg==",
       "dependencies": [
         "@sentry/core",
         "@sentry/server-utils"
       ]
     },
-    "@sentry/server-utils@11.23.0": {
-      "integrity": "sha512-rJBw3FyX8BScljHTkBm759XJPLMGVqsUkC2wEgYt3q6e0ps+/6EZ2JOU4NTyQH3ljPV7nMcawcNEJ8VMUmcFuA==",
+    "@sentry/server-utils@11.27.0": {
+      "integrity": "sha512-FEEO30qQ9LmlJyVEuiLBsVAW59/KNBprnS8WZ12BuAr6LFpm1CrNPCl0PYR2cqnu4RL2esQ9tbKoCDQIPDfhIQ==",
       "dependencies": [
         "@opentelemetry/api",
         "@sentry/conventions",
@@ -1529,6 +1481,9 @@
       ],
       "bin": true
     },
+    "node-sqlite3-wasm@0.8.59": {
+      "integrity": "sha512-BsVATSCxLzgpdj6Ey6bZ72MzhkXTCPmb9aVCqyptiwRojo/hzCCoXILoU0SiU7av+iiSyLCTLsCrV96yNUf2/w=="
+    },
     "ohash@2.0.11": {
       "integrity": "sha512-RdR9FQrFwNBNXAr4GixM8YaRZRJ5PUWbKYbE5eOsrwAjJW0q2REGcf79oYPsLyskQCZG1PLN+S/K1V00joZAoQ=="
     },
@@ -1683,9 +1638,6 @@
     "process-warning@5.1.0": {
       "integrity": "sha512-jQSaVHsPgtyw60e1rQ/A+/ArPEj/S8pS/vFnyGa/gYFXrKk/6RuDkoqVDQ5NI5MmS01698ltlAk0NoDBNLujRw=="
     },
-    "progress@2.0.3": {
-      "integrity": "sha512-7PiHtLll5LdnKIMw100I+8xJXR5gW2QwWYkT6iJva0bXitZKa/XMrSbdmg3r2Xnaidz9Qumd0VPaMrZlF9V9sA=="
-    },
     "proper-lockfile@4.1.2": {
       "integrity": "sha512-TjNPblN4BwAWMXU8s9AEz4JmQxnD1NNL7bNOY/AKUzyamc379FWASUhc/K1pL2noVb+XmZKLL68cjzLsiOAMaA==",
       "dependencies": [
@@ -1693,9 +1645,6 @@
         "retry",
         "signal-exit@3.0.7"
       ]
-    },
-    "proxy-from-env@1.1.0": {
-      "integrity": "sha512-D+zkORCbA9f1tdWRK0RaCR3GPv50cMxcrz4X8k5LTSUD1Dkw47mKJEZQNunItRTkWwgtaUSo1RVFRIG9ZXiFYg=="
     },
     "pure-rand@6.1.0": {
       "integrity": "sha512-bVWawvoZoBYpp6yIoQtQXHZjmz35RSVHnUOTefl8Vcjr8snTPY1wnpSPMWekcFwbxI6gtmT7rSYPFvz71ldiOA=="
@@ -1989,8 +1938,8 @@
       "npm:@ai-sdk/azure@^4.0.135",
       "npm:@prisma/adapter-pg@^7.10.1",
       "npm:@prisma/client@^7.10.1",
-      "npm:@sentry/cli@^3.8.2",
-      "npm:@sentry/deno@^11.23.0",
+      "npm:@sentry/cli@^4.7.0",
+      "npm:@sentry/deno@^11.25.0",
       "npm:ai@^7.0.187",
       "npm:bullmq@^6.7.10",
       "npm:cat-loggr@^1.2.2",
