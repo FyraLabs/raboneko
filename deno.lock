@@ -11,13 +11,13 @@
     "npm:bullmq@^6.7.13": "6.7.14_ioredis@6.1.1",
     "npm:cat-loggr@^1.2.2": "1.2.2",
     "npm:dayjs@^1.11.23": "1.11.23",
-    "npm:discord-api-types@~0.38.62": "0.38.62",
+    "npm:discord-api-types@~0.38.64": "0.38.64",
     "npm:discord.js@^14.28.1": "14.28.1",
     "npm:fastify@^5.12.8": "5.12.8",
     "npm:ioredis@^6.1.1": "6.1.1",
     "npm:parse-duration@^2.1.11": "2.1.11",
     "npm:prisma@^7.10.1": "7.10.1_@types+node@26.6.5_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1__react@19.3.1",
-    "npm:slash-create@^7.1.0": "7.1.0_fastify@5.12.8",
+    "npm:slash-create@^7.2.0": "7.2.0_fastify@5.12.8",
     "npm:slash-up@^1.4.2": "1.4.2_fastify@5.10.0",
     "npm:zod@^4.6.7": "4.6.7"
   },
@@ -1091,8 +1091,8 @@
     "detect-libc@2.1.2": {
       "integrity": "sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ=="
     },
-    "discord-api-types@0.38.62": {
-      "integrity": "sha512-HaBNBR5/IexJZg4Cvehcvf4jJ1d/0eXkPz0B+qeDTDcgG8t3UAqzRq2Ve9FaJbSbGPHliAAYMEwakSOB0fM79Q=="
+    "discord-api-types@0.38.64": {
+      "integrity": "sha512-86cY141WU4rnn8sa0wBrfth/p3k5fIxUSu4qAMD1R0gzDWlBfDGEhxT/mk7x4HXQ0SLSp8qpuYebbP6rUgydGg=="
     },
     "discord.js@14.28.1": {
       "integrity": "sha512-Je5OcqgurnIUQK4vR+gQnmzOf/lNQsD6d/UkV8ZOj+bFa5zJXPyiGXlbywp2EagwshVT18y7YNQNSRd3FjYkDw==",
@@ -1762,8 +1762,8 @@
         "fastify@5.10.0"
       ]
     },
-    "slash-create@7.1.0_fastify@5.12.8": {
-      "integrity": "sha512-0WAW6gP7RjGRwHAXNH8elv+izy3AyHoPXsTz6j+z4FiKyazWfC8LJb5naHvn/oLBNpnAWY+qn9jyGqIR8GHCTQ==",
+    "slash-create@7.2.0_fastify@5.12.8": {
+      "integrity": "sha512-HrH/7Ju7z56RvqJFlW14aFk8rWxG0ggCL9naRKToUk8gQV3wGFTjKgR5DPl6ZbtYpkJsVeaV+6gi24yDscPxow==",
       "dependencies": [
         "dequal",
         "eventemitter3",
@@ -1944,13 +1944,13 @@
       "npm:bullmq@^6.7.13",
       "npm:cat-loggr@^1.2.2",
       "npm:dayjs@^1.11.23",
-      "npm:discord-api-types@~0.38.62",
+      "npm:discord-api-types@~0.38.64",
       "npm:discord.js@^14.28.1",
       "npm:fastify@^5.12.8",
       "npm:ioredis@^6.1.1",
       "npm:parse-duration@^2.1.11",
       "npm:prisma@^7.10.1",
-      "npm:slash-create@^7.1.0",
+      "npm:slash-create@^7.2.0",
       "npm:slash-up@^1.4.2",
       "npm:zod@^4.6.7"
     ]
