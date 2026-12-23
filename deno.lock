@@ -8,7 +8,7 @@
     "npm:@sentry/cli@^4.8.0": "4.8.0",
     "npm:@sentry/deno@^11.25.0": "11.27.0",
     "npm:ai@^7.1.3": "7.1.5_zod@4.6.7",
-    "npm:bullmq@^6.7.13": "6.7.14_ioredis@6.1.1",
+    "npm:bullmq@^6.7.15": "6.8.0_ioredis@6.1.1",
     "npm:cat-loggr@^1.2.2": "1.2.2",
     "npm:dayjs@^1.11.23": "1.11.23",
     "npm:discord-api-types@~0.38.62": "0.38.62",
@@ -873,8 +873,8 @@
     "buffer-from@1.1.2": {
       "integrity": "sha512-E+XQCRwSbaaiChtv6k6Dwgc+bx+Bs6vuKJHHl5kox/BaKbhiXzqQOwK4cO22yElGp2OCmjwVhT3HmxgyPGnJfQ=="
     },
-    "bullmq@6.7.14_ioredis@6.1.1": {
-      "integrity": "sha512-2K39D958zVZhtV1L+1HO1EpRxuLd+isCedyas3vf0jRrjcodm0Q3TozPndz6OEK7yzrUaIHkJQV5kSVt5/Qa8Q==",
+    "bullmq@6.8.0_ioredis@6.1.1": {
+      "integrity": "sha512-vfP2X4kf2Sk/NsiS/vTbINKjCnUe3o1vghiN8yRxiqvOxKfRK22tW0JMLrlSzMhMOAcrKsHP3AZVuvviQfLHYw==",
       "dependencies": [
         "cron-parser",
         "ioredis",
@@ -1941,7 +1941,7 @@
       "npm:@sentry/cli@^4.8.0",
       "npm:@sentry/deno@^11.25.0",
       "npm:ai@^7.1.3",
-      "npm:bullmq@^6.7.13",
+      "npm:bullmq@^6.7.15",
       "npm:cat-loggr@^1.2.2",
       "npm:dayjs@^1.11.23",
       "npm:discord-api-types@~0.38.62",
