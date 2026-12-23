@@ -6,7 +6,7 @@
     "npm:@prisma/adapter-pg@^7.10.1": "7.10.1",
     "npm:@prisma/client@^7.10.1": "7.10.1_prisma@7.10.1__@types+node@26.6.5__@types+react@19.3.0__react@19.3.1__react-dom@19.3.1___react@19.3.1_@types+node@26.6.5_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1__react@19.3.1",
     "npm:@sentry/cli@^4.8.0": "4.8.0",
-    "npm:@sentry/deno@^11.25.0": "11.27.0",
+    "npm:@sentry/deno@^11.27.0": "11.28.0",
     "npm:ai@^7.1.3": "7.1.5_zod@4.6.7",
     "npm:bullmq@^6.7.15": "6.8.0_ioredis@6.1.1",
     "npm:cat-loggr@^1.2.2": "1.2.2",
@@ -608,14 +608,14 @@
     "@sentry/conventions@0.38.0": {
       "integrity": "sha512-JMjECG8vRRZUffebxoqx9BVorVd0J0u4t9xJGY3E2VAGce47v/C6JutV+5muoEXHgDrx68OnMFaQA8qNeD/0tw=="
     },
-    "@sentry/core@11.27.0": {
-      "integrity": "sha512-XOWLFj4ffYQTlLTSggrXW4dUgRv8FGvnGgQ2M9NoVw0frdpiXvuugmp3zWzVh3vq2qzE06kPlvFTr9lU2i/K2Q==",
+    "@sentry/core@11.28.0": {
+      "integrity": "sha512-IebFgw19/TPNorKvUY9GFjwTnKt5nSbgoc9qJLmsKIBMwMpQrCCN4JTjA/lG0hGCZarNPDrtRiqxBH/uxVsUUg==",
       "dependencies": [
         "@sentry/conventions"
       ]
     },
-    "@sentry/deno@11.27.0": {
-      "integrity": "sha512-woXCPpZ9rHzVqLLAKjTm6Su51mH2LhhsVLbW7w9QhvuA/lPeg6nU+iqiTJs9wCwC+JtqkuJYHNO8IrGFpnkfAA==",
+    "@sentry/deno@11.28.0": {
+      "integrity": "sha512-iIBkJ8VSzjS9EpUbfZH9DWKp3EBlrnlwy7w8+yC8CnTZLicC9nU9EyHRpAqJ5RRfhvK/+zL5P6wQfmcB792Dwg==",
       "dependencies": [
         "@opentelemetry/api",
         "@sentry/conventions",
@@ -624,15 +624,15 @@
         "@sentry/server-utils"
       ]
     },
-    "@sentry/server-runtime-injection@11.27.0": {
-      "integrity": "sha512-iPLJTsidZ6J95VSHtCWgPRZIf7Yt8czZ/SZlLH3SZBfMfAB+MkT/zCzq3NAPVYa1+1G3ROEslovoVmS45xrVwg==",
+    "@sentry/server-runtime-injection@11.28.0": {
+      "integrity": "sha512-H5ylLHRdNolYvzbjb4uKnaYiLTpHsZWY5xyHNcM2LOb6IZhV1/PDPUvJtHU10yHJZ1xYmsNL71/xEMHUqcBXbg==",
       "dependencies": [
         "@sentry/core",
         "@sentry/server-utils"
       ]
     },
-    "@sentry/server-utils@11.27.0": {
-      "integrity": "sha512-FEEO30qQ9LmlJyVEuiLBsVAW59/KNBprnS8WZ12BuAr6LFpm1CrNPCl0PYR2cqnu4RL2esQ9tbKoCDQIPDfhIQ==",
+    "@sentry/server-utils@11.28.0": {
+      "integrity": "sha512-fDUQMyHobKWtER79S5uDOh5AzvQs7655tilFDTjgTv5Ta3hPhWayf2EDF1VIbsHM8C/LSfJrhvF4Fk4qLptD1A==",
       "dependencies": [
         "@opentelemetry/api",
         "@sentry/conventions",
@@ -1955,7 +1955,7 @@
       "npm:@prisma/adapter-pg@^7.10.1",
       "npm:@prisma/client@^7.10.1",
       "npm:@sentry/cli@^4.8.0",
-      "npm:@sentry/deno@^11.25.0",
+      "npm:@sentry/deno@^11.27.0",
       "npm:ai@^7.1.3",
       "npm:bullmq@^6.7.15",
       "npm:cat-loggr@^1.2.2",
