@@ -2,7 +2,7 @@
   "version": "5",
   "specifiers": {
     "jsr:@std/dotenv@~0.225.8": "0.225.8",
-    "npm:@ai-sdk/azure@^4.0.141": "4.0.142_zod@4.6.7",
+    "npm:@ai-sdk/azure@^4.0.144": "4.0.149_zod@4.6.7",
     "npm:@prisma/adapter-pg@^7.10.1": "7.10.1",
     "npm:@prisma/client@^7.10.1": "7.10.1_prisma@7.10.1__@types+node@26.6.5__@types+react@19.3.0__react@19.3.1__react-dom@19.3.1___react@19.3.1_@types+node@26.6.5_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1__react@19.3.1",
     "npm:@sentry/cli@^4.8.0": "4.8.0",
@@ -27,45 +27,55 @@
     }
   },
   "npm": {
-    "@ai-sdk/azure@4.0.142_zod@4.6.7": {
-      "integrity": "sha512-d7q+gSKjTPRNrGtzGOsAxtuu8KwY4it21TnD7ZlwykCe2rIBWCoF+BNKO6V9mdFtakQeKhW/MbQUnE4s7N8u5w==",
+    "@ai-sdk/azure@4.0.149_zod@4.6.7": {
+      "integrity": "sha512-w09gYyKDTzvfxLxb7m27BuC+iB8qLG0q5xChpt6e6f41oag6nfNKtMbIGA6cy3DTK+AjXomWoWkl/ZiONmM83A==",
       "dependencies": [
         "@ai-sdk/deepseek",
         "@ai-sdk/openai",
-        "@ai-sdk/provider",
-        "@ai-sdk/provider-utils",
+        "@ai-sdk/provider@4.0.43",
+        "@ai-sdk/provider-utils@5.0.96_zod@4.6.7",
         "zod"
       ]
     },
-    "@ai-sdk/deepseek@3.0.98_zod@4.6.7": {
-      "integrity": "sha512-NJNw6CqGBsPV9p9+DuP7hFIcHecaspcShANR3sDVFkz3vNq3xYmVcSPHmktvsa4WC8qxqcC9UmIE692ccLq3WQ==",
+    "@ai-sdk/deepseek@3.0.102_zod@4.6.7": {
+      "integrity": "sha512-e7H+HTrUqinuVtMkoYtmiSkOyGxOpo6FpeQHkNmKVMzAensliXJLMXJieOBtgGIocOe4BOeVprKRwFSl17WP+Q==",
       "dependencies": [
-        "@ai-sdk/provider",
-        "@ai-sdk/provider-utils",
+        "@ai-sdk/provider@4.0.43",
+        "@ai-sdk/provider-utils@5.0.96_zod@4.6.7",
         "zod"
       ]
     },
     "@ai-sdk/gateway@4.0.167_zod@4.6.7": {
       "integrity": "sha512-VonYPckLc/AtydRUcgEj0NbazkY65uHBcpp/V1KyIPpofIqL+HaP2hjf86qRq7GLPuhDQtoxQi0JUW3rtqipSg==",
       "dependencies": [
-        "@ai-sdk/provider",
-        "@ai-sdk/provider-utils",
+        "@ai-sdk/provider@4.0.40",
+        "@ai-sdk/provider-utils@5.0.92_zod@4.6.7",
         "@vercel/oidc",
         "zod"
       ]
     },
-    "@ai-sdk/openai@4.0.134_zod@4.6.7": {
-      "integrity": "sha512-KCkHSc22EoqCXaxfI6mgYAZz/eng2sP5uO6zsu5Nu+HHZeEADJeRaQFhoxGWcNlR4vUUTASAOU4m3qRV1dm1oA==",
+    "@ai-sdk/openai@4.0.141_zod@4.6.7": {
+      "integrity": "sha512-Oh/jFnxa+fnmUE31w4chXuFZdPXYjMWFRHiWMIem4ZGPdGcvXJhZ8j0T8SWH7piUiZgfogQltXr2zl0G4AOXiw==",
       "dependencies": [
-        "@ai-sdk/provider",
-        "@ai-sdk/provider-utils",
+        "@ai-sdk/provider@4.0.43",
+        "@ai-sdk/provider-utils@5.0.96_zod@4.6.7",
         "zod"
       ]
     },
     "@ai-sdk/provider-utils@5.0.92_zod@4.6.7": {
       "integrity": "sha512-Eg94P7wF2/iaVn5hYcpbfCbvy+6PO9e7srTQS9+6sx/rXyzcP00iOrTz4inRjfsV5m+csThYt5jg6WR04GLY/g==",
       "dependencies": [
-        "@ai-sdk/provider",
+        "@ai-sdk/provider@4.0.40",
+        "@standard-schema/spec",
+        "@workflow/serde",
+        "eventsource-parser",
+        "zod"
+      ]
+    },
+    "@ai-sdk/provider-utils@5.0.96_zod@4.6.7": {
+      "integrity": "sha512-/Yj9xAWB2n/hC5PGYnQZJwahxo0Q5/oTbyX59AC8bscProOFbJ9flhFHHy0iaY/bWifKSziaeZYeimqn0EY5Rg==",
+      "dependencies": [
+        "@ai-sdk/provider@4.0.43",
         "@standard-schema/spec",
         "@workflow/serde",
         "eventsource-parser",
@@ -74,6 +84,12 @@
     },
     "@ai-sdk/provider@4.0.40": {
       "integrity": "sha512-NtOF+ZFG6L1LIADoPAWy3yKMJgUOMlnB26eF/Qo9G5rMT6QkorqjJ03jX+i0t0Qm8fpC6ZkL7cInn92r6cmngA==",
+      "dependencies": [
+        "json-schema"
+      ]
+    },
+    "@ai-sdk/provider@4.0.43": {
+      "integrity": "sha512-DjOYOdZ3dzi5aexmgNpea2TXVOCFqgnfpMmOovSzo8QOXwVLHI4PiG6Xm6YPL283bcPzJ/lfv1QTtdD0HnzTmg==",
       "dependencies": [
         "json-schema"
       ]
@@ -813,8 +829,8 @@
       "integrity": "sha512-6d/PNtC8xld2BgqLedvrjTfGuR3i8Blw3kWFdQzUb2cvYBgtujIqrE5qMG1uHdMZfLkUipUBHmGYdNLO4gKWyg==",
       "dependencies": [
         "@ai-sdk/gateway",
-        "@ai-sdk/provider",
-        "@ai-sdk/provider-utils",
+        "@ai-sdk/provider@4.0.40",
+        "@ai-sdk/provider-utils@5.0.92_zod@4.6.7",
         "zod"
       ]
     },
@@ -1935,7 +1951,7 @@
   "workspace": {
     "dependencies": [
       "jsr:@std/dotenv@~0.225.8",
-      "npm:@ai-sdk/azure@^4.0.141",
+      "npm:@ai-sdk/azure@^4.0.144",
       "npm:@prisma/adapter-pg@^7.10.1",
       "npm:@prisma/client@^7.10.1",
       "npm:@sentry/cli@^4.8.0",
