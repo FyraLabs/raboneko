@@ -7,7 +7,7 @@
     "npm:@prisma/client@^7.10.1": "7.10.1_prisma@7.10.1__@types+node@26.6.5__@types+react@19.3.0__react@19.3.1__react-dom@19.3.1___react@19.3.1_@types+node@26.6.5_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1__react@19.3.1",
     "npm:@sentry/cli@^4.8.0": "4.8.0",
     "npm:@sentry/deno@^11.27.0": "11.28.0",
-    "npm:ai@^7.1.15": "7.1.18_zod@4.6.7",
+    "npm:ai@^7.1.18": "7.1.20_zod@4.6.7",
     "npm:bullmq@^6.7.15": "6.8.0_ioredis@6.1.1",
     "npm:cat-loggr@^1.2.2": "1.2.2",
     "npm:dayjs@^1.11.23": "1.11.23",
@@ -45,11 +45,11 @@
         "zod"
       ]
     },
-    "@ai-sdk/gateway@4.0.179_zod@4.6.7": {
-      "integrity": "sha512-tjhArIMI1QA38O9Ay4njtU3vHevCeZLB4QGY0kwxbyWMCKHykCSLpc7NT5QJQrUC/HQ8WNuBkv+ON/X5JzZmNw==",
+    "@ai-sdk/gateway@4.0.180_zod@4.6.7": {
+      "integrity": "sha512-JPgnzUlyiu9Olu2Fie4eHbJ+8V2azMpWZ++jA5HQzRelQVno3qBfkymlj59DkpF20ObgX3uZ/bW5l7cNOTAsCg==",
       "dependencies": [
         "@ai-sdk/provider",
-        "@ai-sdk/provider-utils@5.0.98_zod@4.6.7",
+        "@ai-sdk/provider-utils@5.0.99_zod@4.6.7",
         "@vercel/oidc",
         "zod"
       ]
@@ -72,8 +72,8 @@
         "zod"
       ]
     },
-    "@ai-sdk/provider-utils@5.0.98_zod@4.6.7": {
-      "integrity": "sha512-p2vDkPKt9n/8OuP7LNnZWuNHKADkmEvkCZC0mZStFFduf4wdiAzKjBEogJfzYRzHQeLnmJVM5sV8Gn7ln/O1dw==",
+    "@ai-sdk/provider-utils@5.0.99_zod@4.6.7": {
+      "integrity": "sha512-ipq+05Rc8X9CrtCHGBi/t9HUs6BQpW7rlAKp9ddCuJufNufdcbO7adsywg/FUswF0mzap+sGDrdls1K0PoYMlg==",
       "dependencies": [
         "@ai-sdk/provider",
         "@standard-schema/spec",
@@ -836,12 +836,12 @@
     "abstract-logging@2.0.1": {
       "integrity": "sha512-2BjRTZxTPvheOvGbBslFSYOUkr+SjPtOnrLP33f+VIWLzezQpZcqVg7ja3L4dBXmzzgwT+a029jRx5PCi3JuiA=="
     },
-    "ai@7.1.18_zod@4.6.7": {
-      "integrity": "sha512-WtmH6b7J2cn3T++fSXhv6MiTI7O16icxaEtjJDzvnLaY+1IpJ3IAjruzFIPk1Sd4KUX2DqCDZBlDwa74OsRV2w==",
+    "ai@7.1.20_zod@4.6.7": {
+      "integrity": "sha512-G9WB3ySgM3Bz+0YsHcupuokODZAZucSgMZFXwa7GV8MjxD0njAM6lTabQ7n1K8YMpzTmvNUJtJ1Jgw0T6yIZsg==",
       "dependencies": [
         "@ai-sdk/gateway",
         "@ai-sdk/provider",
-        "@ai-sdk/provider-utils@5.0.98_zod@4.6.7",
+        "@ai-sdk/provider-utils@5.0.99_zod@4.6.7",
         "zod"
       ]
     },
@@ -2026,7 +2026,7 @@
       "npm:@prisma/client@^7.10.1",
       "npm:@sentry/cli@^4.8.0",
       "npm:@sentry/deno@^11.27.0",
-      "npm:ai@^7.1.15",
+      "npm:ai@^7.1.18",
       "npm:bullmq@^6.7.15",
       "npm:cat-loggr@^1.2.2",
       "npm:dayjs@^1.11.23",
