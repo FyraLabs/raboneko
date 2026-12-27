@@ -13,11 +13,11 @@
     "npm:dayjs@^1.11.23": "1.11.23",
     "npm:discord-api-types@~0.38.64": "0.38.64",
     "npm:discord.js@^14.28.1": "14.28.1",
-    "npm:fastify@^5.12.8": "5.12.8",
+    "npm:fastify@^5.12.10": "5.12.10",
     "npm:ioredis@^6.1.1": "6.1.1",
     "npm:parse-duration@^2.1.11": "2.1.11",
     "npm:prisma@^7.10.1": "7.10.1_@types+node@26.6.5_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1__react@19.3.1",
-    "npm:slash-create@^7.2.0": "7.2.0_fastify@5.12.8",
+    "npm:slash-create@^7.2.0": "7.2.0_fastify@5.12.10",
     "npm:slash-up@^1.4.2": "1.4.2_fastify@5.10.0",
     "npm:zod@^4.6.7": "4.6.7"
   },
@@ -1281,8 +1281,8 @@
         "toad-cache"
       ]
     },
-    "fastify@5.12.8": {
-      "integrity": "sha512-moP8exb2sCHLUbJkwp+I6C0padhy4D8lp0SdmzY7HhSdZuqm7O/u3o2aq7u8okaQ//33QDzj3G/u+FsSdB8Qzw==",
+    "fastify@5.12.10": {
+      "integrity": "sha512-ieKIElsU4FcDj/7IQ9y3WivB9MKY7z5c7g3MkKysqb+kW2aG5cQ9SPTY8DD7sM8uqWq1/PidFT/6GczhUZaaMg==",
       "dependencies": [
         "@fastify/ajv-compiler",
         "@fastify/error",
@@ -1833,17 +1833,17 @@
         "fastify@5.10.0"
       ]
     },
-    "slash-create@7.2.0_fastify@5.12.8": {
+    "slash-create@7.2.0_fastify@5.12.10": {
       "integrity": "sha512-HrH/7Ju7z56RvqJFlW14aFk8rWxG0ggCL9naRKToUk8gQV3wGFTjKgR5DPl6ZbtYpkJsVeaV+6gi24yDscPxow==",
       "dependencies": [
         "dequal",
         "eventemitter3",
-        "fastify@5.12.8",
+        "fastify@5.12.10",
         "tweetnacl",
         "undici@6.28.0"
       ],
       "optionalPeers": [
-        "fastify@5.12.8"
+        "fastify@5.12.10"
       ]
     },
     "slash-up@1.4.2_fastify@5.10.0": {
@@ -2032,7 +2032,7 @@
       "npm:dayjs@^1.11.23",
       "npm:discord-api-types@~0.38.64",
       "npm:discord.js@^14.28.1",
-      "npm:fastify@^5.12.8",
+      "npm:fastify@^5.12.10",
       "npm:ioredis@^6.1.1",
       "npm:parse-duration@^2.1.11",
       "npm:prisma@^7.10.1",
