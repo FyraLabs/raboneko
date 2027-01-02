@@ -8,7 +8,7 @@
     "npm:@sentry/cli@^4.9.0": "4.9.0",
     "npm:@sentry/deno@^11.29.0": "11.29.0",
     "npm:ai@^7.1.18": "7.1.20_zod@4.6.7",
-    "npm:bullmq@^6.7.15": "6.8.0_ioredis@6.2.0",
+    "npm:bullmq@^6.9.8": "6.9.13_ioredis@6.2.0",
     "npm:cat-loggr@^1.2.2": "1.2.2",
     "npm:dayjs@^1.11.23": "1.11.23",
     "npm:discord-api-types@~0.38.64": "0.38.64",
@@ -900,8 +900,8 @@
     "buffer-from@1.1.2": {
       "integrity": "sha512-E+XQCRwSbaaiChtv6k6Dwgc+bx+Bs6vuKJHHl5kox/BaKbhiXzqQOwK4cO22yElGp2OCmjwVhT3HmxgyPGnJfQ=="
     },
-    "bullmq@6.8.0_ioredis@6.2.0": {
-      "integrity": "sha512-vfP2X4kf2Sk/NsiS/vTbINKjCnUe3o1vghiN8yRxiqvOxKfRK22tW0JMLrlSzMhMOAcrKsHP3AZVuvviQfLHYw==",
+    "bullmq@6.9.13_ioredis@6.2.0": {
+      "integrity": "sha512-mMQ74Sx4fc5vLESrHsike81U77YEsNLydZqScM9/xjaqBrwnIVpnIIA/x4N5X0gnLb868hIdTobWHMIHhn0qSQ==",
       "dependencies": [
         "cron-parser",
         "ioredis",
@@ -997,8 +997,8 @@
     "cookie@1.1.1": {
       "integrity": "sha512-ei8Aos7ja0weRpFzJnEA9UHJ/7XQmqglbRwnf2ATjcB9Wq874VKH9kfjjirM6UhU2/E5fFYadylyhFldcqSidQ=="
     },
-    "cron-parser@5.10.7": {
-      "integrity": "sha512-ST6Y7vq40qyah/5sGTKpj2DpABiRL9khy8xC+amICUXbwAWXzzzWs11wxyV/hG+SVQHMLyUKRxBZpqElsJo8+Q==",
+    "cron-parser@5.11.0": {
+      "integrity": "sha512-xdyeE3iQWwgRPaS3DJfVD/ZJ5doAdR6xZ8nSXxwWhfupKAUJ32kJKSYGycYl7BWNWoZUXsXKnizs/GcR2DkHyA==",
       "dependencies": [
         "luxon"
       ]
@@ -2027,7 +2027,7 @@
       "npm:@sentry/cli@^4.9.0",
       "npm:@sentry/deno@^11.29.0",
       "npm:ai@^7.1.18",
-      "npm:bullmq@^6.7.15",
+      "npm:bullmq@^6.9.8",
       "npm:cat-loggr@^1.2.2",
       "npm:dayjs@^1.11.23",
       "npm:discord-api-types@~0.38.64",
