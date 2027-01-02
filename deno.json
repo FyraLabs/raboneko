@@ -23,7 +23,7 @@
     "discord.js": "npm:discord.js@^14.28.1",
     "fastify": "npm:fastify@^5.12.10",
     "ioredis": "npm:ioredis@^6.2.0",
-    "parse-duration": "npm:parse-duration@^2.1.11",
+    "parse-duration": "npm:parse-duration@^2.3.1",
     "prisma": "npm:prisma@^7.10.1",
     "slash-create": "npm:slash-create@^7.2.0",
     "slash-up": "npm:slash-up@^1.4.2",
