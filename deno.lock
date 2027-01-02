@@ -11,13 +11,13 @@
     "npm:bullmq@^6.7.15": "6.8.0_ioredis@6.2.0",
     "npm:cat-loggr@^1.2.2": "1.2.2",
     "npm:dayjs@^1.11.23": "1.11.23",
-    "npm:discord-api-types@~0.38.64": "0.38.64",
-    "npm:discord.js@^14.28.1": "14.28.1",
+    "npm:discord-api-types@~0.38.65": "0.38.65",
+    "npm:discord.js@^14.29.0": "14.29.0",
     "npm:fastify@^5.12.10": "5.12.10",
     "npm:ioredis@^6.2.0": "6.2.0",
     "npm:parse-duration@^2.1.11": "2.1.11",
     "npm:prisma@^7.10.1": "7.10.1_@types+node@26.6.5_@types+react@19.3.0_react@19.3.1_react-dom@19.3.1__react@19.3.1",
-    "npm:slash-create@^7.2.0": "7.2.0_fastify@5.12.10",
+    "npm:slash-create@^7.2.1": "7.2.1_fastify@5.12.10",
     "npm:slash-up@^1.4.2": "1.4.2_fastify@5.10.0",
     "npm:zod@^4.6.7": "4.6.7"
   },
@@ -88,8 +88,8 @@
         "json-schema"
       ]
     },
-    "@discordjs/builders@1.15.0": {
-      "integrity": "sha512-AifaDWTw6WUDhKBn8E6mwwoyjDAcfsYq+ZE0nKSu1dMH1NLR22D3hGkNx+ctEv8NqHEHdAZnP5REteHDmn1lkA==",
+    "@discordjs/builders@1.16.0": {
+      "integrity": "sha512-QxXSh9U2iXKCRaNdzQasjJ/cDIellQ0V+NkKBgs6YZ8RB+cnw08nFQXPGqDki5rN+a9uO8rERjs73mhx59RzbQ==",
       "dependencies": [
         "@discordjs/formatters",
         "@discordjs/util",
@@ -1118,11 +1118,11 @@
     "detect-libc@2.1.2": {
       "integrity": "sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ=="
     },
-    "discord-api-types@0.38.64": {
-      "integrity": "sha512-86cY141WU4rnn8sa0wBrfth/p3k5fIxUSu4qAMD1R0gzDWlBfDGEhxT/mk7x4HXQ0SLSp8qpuYebbP6rUgydGg=="
+    "discord-api-types@0.38.65": {
+      "integrity": "sha512-v6R2dR7/PW0+lItDQJcgQA/40pxPXJ/ofLiqjEEYBK8SsrMxQA5Fis26G8H/2iDgpCzYYwJk1QOp45U2VM2ZYQ=="
     },
-    "discord.js@14.28.1": {
-      "integrity": "sha512-Je5OcqgurnIUQK4vR+gQnmzOf/lNQsD6d/UkV8ZOj+bFa5zJXPyiGXlbywp2EagwshVT18y7YNQNSRd3FjYkDw==",
+    "discord.js@14.29.0": {
+      "integrity": "sha512-zx4AikaeHwGD5wePz4h7GO9cZ4mztuolSxkTurwbTkJPcVNeTj65na/oYE8SVskGHspi4ryvQeQq/HAkXw24PA==",
       "dependencies": [
         "@discordjs/builders",
         "@discordjs/collection@1.5.3",
@@ -1473,8 +1473,8 @@
     "luxon@3.7.2": {
       "integrity": "sha512-vtEhXh/gNjI9Yg1u4jX/0YVPMvxzHuGgCm6tC5kZyb08yjGWGnqAjGJvcXbqQR2P3MyMEFnRbpcdFS6PBcLqew=="
     },
-    "magic-bytes.js@1.13.1": {
-      "integrity": "sha512-x5sn4UX2k5gCWlcfmoFwG4TPie8+dctESyqOBdhB5p6MsgWXdBKGmt9nXPObj/JI50TTL928lc5Yt1WntMn1bw=="
+    "magic-bytes.js@1.14.7": {
+      "integrity": "sha512-fcht2EdoJstPBTH0iokmZeO8of1fSN4esbKZhVeplPL4ZUs8uK4DOfmyQYq6EbTtf3x4Th1ao/ZXE0sKoE5CrQ=="
     },
     "merge-stream@2.0.0": {
       "integrity": "sha512-abv/qOcuPfk3URPfDzmZU1LKmuw8kT+0nIHvKrKgFrwifol/doWcdA4ZqsWQ8ENrFKkd67Mfpo/LovbIUsbt3w=="
@@ -1833,8 +1833,8 @@
         "fastify@5.10.0"
       ]
     },
-    "slash-create@7.2.0_fastify@5.12.10": {
-      "integrity": "sha512-HrH/7Ju7z56RvqJFlW14aFk8rWxG0ggCL9naRKToUk8gQV3wGFTjKgR5DPl6ZbtYpkJsVeaV+6gi24yDscPxow==",
+    "slash-create@7.2.1_fastify@5.12.10": {
+      "integrity": "sha512-/VXHwQBDVJXgdwzRUdr4st8aFRNEt4rElyCcF8u3cPzXXNfkqleJsiY2G6RHK0+pYH7ZeaWsICKVC7Lq8EasvQ==",
       "dependencies": [
         "dequal",
         "eventemitter3",
@@ -1968,8 +1968,8 @@
         "strip-ansi"
       ]
     },
-    "ws@8.22.1": {
-      "integrity": "sha512-oyL6OPYme/CmiFvNuGzeoxCJ4nOrZE2O1FwM9MWM1AsGri6nLXB2pg+lNA8aLeXMSav0J6eIVS1j6vUPzUtK9g=="
+    "ws@8.23.4": {
+      "integrity": "sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw=="
     },
     "xdg-app-paths@5.1.0": {
       "integrity": "sha512-RAQ3WkPf4KTU1A8RtFx3gWywzVKe00tfOPFfl2NDGqbIFENQO4kqAJp7mhQjNj/33W5x5hiWWUdyfPq/5SU3QA==",
@@ -2030,13 +2030,13 @@
       "npm:bullmq@^6.7.15",
       "npm:cat-loggr@^1.2.2",
       "npm:dayjs@^1.11.23",
-      "npm:discord-api-types@~0.38.64",
-      "npm:discord.js@^14.28.1",
+      "npm:discord-api-types@~0.38.65",
+      "npm:discord.js@^14.29.0",
       "npm:fastify@^5.12.10",
       "npm:ioredis@^6.2.0",
       "npm:parse-duration@^2.1.11",
       "npm:prisma@^7.10.1",
-      "npm:slash-create@^7.2.0",
+      "npm:slash-create@^7.2.1",
       "npm:slash-up@^1.4.2",
       "npm:zod@^4.6.7"
     ]
